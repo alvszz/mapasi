@@ -2,9 +2,11 @@
 
 Aplicação web para estudantes de Sistemas de Informação que ainda não sabem qual área seguir. São 8 perguntas, e o resultado mostra a afinidade com cinco trilhas: desenvolvimento, dados, segurança, infraestrutura e gestão.
 
+Site: https://mapasi.vercel.app
+
 ## Como testar
 
-1. Abra o site e clique em **Responder o questionário**.
+1. Abra https://mapasi.vercel.app e clique em **Responder o questionário**.
 2. Marque uma opção em cada uma das 8 perguntas e clique em **Ver meu resultado**.
 3. No resultado, abra uma trilha. A página mostra descrição, competências, tecnologias e próximos passos.
 4. Volte em **Resultado** e recarregue a página. O resultado continua lá.
