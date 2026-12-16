@@ -1,0 +1,96 @@
+:root {
+  --fundo: #ffffff;
+  --texto: #1f2a24;
+  --suave: #5a665f;
+  --linha: #d5ddd8;
+  --verde: #1d6b4a;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  max-width: 42rem;
+  padding: 0 1.25rem;
+  background: var(--fundo);
+  color: var(--texto);
+  font: 1.0625rem/1.6 "Segoe UI", system-ui, sans-serif;
+}
+
+a { color: var(--verde); }
+
+:focus-visible { outline: 3px solid var(--verde); outline-offset: 2px; }
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .5rem 1.5rem;
+  padding: 1rem 0;
+  border-bottom: 2px solid var(--texto);
+}
+
+header > a { color: var(--texto); font-weight: 700; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+
+main { padding: 1.5rem 0 3rem; }
+h1 { font-size: 1.9rem; line-height: 1.2; }
+h2 { font-size: 1.2rem; margin-top: 2rem; }
+
+footer {
+  padding: 1rem 0 2rem;
+  border-top: 1px solid var(--linha);
+  color: var(--suave);
+  font-size: .9rem;
+}
+
+button { font: inherit; cursor: pointer; }
+
+.botao {
+  display: inline-block;
+  min-height: 48px;
+  padding: .65rem 1.25rem;
+  border: 0;
+  border-radius: 4px;
+  background: var(--verde);
+  color: #fff;
+  text-decoration: none;
+}
+
+fieldset { margin: 0 0 1.5rem; padding: 0; border: 0; }
+legend { padding: 0; margin-bottom: .5rem; font-weight: 600; }
+
+label {
+  display: flex;
+  gap: .6rem;
+  align-items: baseline;
+  padding: .55rem .25rem;
+  border-bottom: 1px solid var(--linha);
+}
+
+input[type="radio"] { accent-color: var(--verde); }
+
+#ranking { padding: 0; list-style: none; }
+
+#ranking li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+#ranking a { font-weight: 600; }
+#ranking p { grid-column: 1 / -1; margin: .25rem 0 0; color: var(--suave); }
+
+.barra { grid-column: 1 / -1; height: .5rem; background: var(--linha); }
+.barra div { height: 100%; background: var(--verde); }
+
+#historico button, #apagar {
+  min-height: 44px;
+  margin: 0 .5rem .5rem 0;
+  padding: .4rem .75rem;
+  border: 1px solid var(--linha);
+  border-radius: 4px;
+  background: none;
+  color: var(--texto);
+}
